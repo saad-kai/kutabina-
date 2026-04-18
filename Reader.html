@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading - Kutabina</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Nastaliq+Urdu&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Kutabina</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="teachers.html">For Teachers</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="reader-page">
+        <!-- Reader Header -->
+        <section class="reader-header">
+            <a href="library.html" class="back-btn">← Back to Library</a>
+            <h1 id="story-title">Story Title</h1>
+            <div class="reader-controls-top">
+                <!-- Language Toggle -->
+                <div class="view-toggle">
+                    <button class="toggle-btn active" data-view="bilingual">
+                        🌍 Bilingual
+                    </button>
+                    <button class="toggle-btn" data-view="english">
+                        🇺🇸 English Only
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Content Area -->
+        <section class="story-content" id="story-content">
+            <div class="story-page">
+                <!-- Story illustration placeholder -->
+                <div class="story-illustration" id="story-illustration">
+                    <div class="illustration-placeholder">
+                        <span class="illustration-icon">🏫</span>
+                    </div>
+                </div>
+
+                <!-- Bilingual text display -->
+                <div class="text-container" id="text-container">
+                    <div class="text-panel english-panel">
+                        <h3 class="panel-label">English</h3>
+                        <p id="english-text" class="story-text"></p>
+                    </div>
+                    <div class="text-panel translation-panel" id="translation-panel">
+                        <h3 class="panel-label" id="translation-label">Translation</h3>
+                        <p id="translation-text" class="story-text rtl-text"></p>
+                    </div>
+                </div>
+
+                <!-- Vocabulary Section -->
+                <div class="vocabulary-section" id="vocabulary-section">
+                    <h4>📝 Key Words</h4>
+                    <div class="vocabulary-list" id="vocabulary-list">
+                        <!-- Vocabulary words inserted by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reader Controls (Bottom) -->
+        <section class="reader-controls">
+            <button class="control-btn" id="prev-btn" disabled>
+                <span class="btn-icon">◀</span>
+                <span class="btn-text">Previous</span>
+            </button>
+            
+            <div class="center-controls">
+                <button class="control-btn audio-btn" id="audio-btn">
+                    <span class="btn-icon">🔊</span>
+                    <span class="btn-text">Play Audio</span>
+                </button>
+                <span class="page-indicator" id="page-indicator">Page 1 of 2</span>
+            </div>
+
+            <button class="control-btn" id="next-btn">
+                <span class="btn-text">Next</span>
+                <span class="btn-icon">▶</span>
+            </button>
+        </section>
+    </main>
+
+    <!-- Vocabulary Modal (for clickable translations) -->
+    <div class="modal" id="vocab-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h3 id="modal-word"></h3>
+            <p id="modal-translation"></p>
+            <button class="btn btn-primary" id="modal-audio-btn">
+                🔊 Hear Pronunciation
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
